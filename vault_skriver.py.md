@@ -42,7 +42,7 @@ Dette viser hvordan den offentlige funksjonen lagre_artikkel (API-et) orkestrere
 
 <html>
 <body>
-<!--StartFragment--><h2 data-pm-slice="1 3 []">Funksjonsoversikt</h2><p>Her er en oversikt over de interne komponentene som gjør jobben.</p>
+<!--StartFragment--><h2 data-pm-slice="1 4 []">Funksjonsoversikt</h2><p>Her er en oversikt over de interne komponentene som gjør jobben.</p>
 Funksjon | Ansvarsområde | Beskrivelse
 -- | -- | --
 lagre_artikkel | Orkestrator (API) | Hovedfunksjonen som styrer hele sekvensen og håndterer feil.
@@ -52,6 +52,10 @@ _behandle_bilder | Bildehåndtering | Skanner tekst etter bilde-URL-er og koordi
 _last_ned_bilde | Nettverk | Utfører selve HTTP-hentingen og lagrer bildet binært på disk.
 _finn_ext | Filtype-detektiv | Analyserer MIME-type og URL for å finne riktig endelse (jpg, png).
 _skriv_til_db | Database | Utfører SQL INSERT og håndterer integritet via PRAGMA-innstillinger.
+
+<!--EndFragment-->
+</body>
+</html>
 
 <h2>Fil- og Datastruktur</h2><h3>Fysisk lagring i Vault</h3><p>Når lagringen er ferdig, vil filene ligge organisert slik i Obsidian-mappen din:</p><pre><code>vault_rot/
 ├── artikler/                  &lt;-- Hovedmappe for artikler
