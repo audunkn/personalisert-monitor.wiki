@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><p data-pm-slice="1 3 []">Denne modulen sørger for atomisk lagring av artikler til en Obsidian-vault og en SQLite-database. Formålet er å sikre at dataene er konsistente på tvers av både filsystemet og databasen.</p><h2>Prosessflyt (Atomisk Skrivesekvens)</h2><p>Dette diagrammet viser hvordan en artikkel blir behandlet fra den kommer inn som rådata til den er trygt lagret.</p><pre><code>
-```mermaid
+```Mermaid
 graph TD
     Start([Rådata inn]) --&gt; S1[1. Generer unik ID &amp; Filnavn]
     S1 --&gt; S2
