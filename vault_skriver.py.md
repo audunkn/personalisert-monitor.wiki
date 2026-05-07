@@ -35,3 +35,7 @@ graph TD
     style SluttFeil fill:#ffcccc,stroke:#f00,stroke-width:2px;
     style S5 fill:#ffcccc,stroke:#f00,stroke-width:1px,stroke-dasharray: 5 5;
 ```
+
+2. Praktisk Funksjonsoversikt (Arkitektur)
+
+Dette viser hvordan den offentlige funksjonen lagre_artikkel (API-et) orkestrerer en rekke spesialiserte, interne hjelpefunksjoner (merket med _) for å utføre oppgaven.
