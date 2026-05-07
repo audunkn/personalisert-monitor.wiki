@@ -1,3 +1,4 @@
+```mermaid
 graph TD
     Start([Rådata inn]) --> S1[1. Generer unik ID & Filnavn];
     S1 --> S2;
@@ -26,3 +27,4 @@ graph TD
     style Slutt fill:#ccf,stroke:#333,stroke-width:2px;
     style SluttFeil fill:#ffcccc,stroke:#f00,stroke-width:2px;
     style S5 fill:#ffcccc,stroke:#f00,stroke-width:1px,stroke-dasharray: 5 5;
+```
