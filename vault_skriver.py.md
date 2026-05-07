@@ -39,7 +39,6 @@ graph TD
 2. Praktisk Funksjonsoversikt (Arkitektur)
 
 Dette viser hvordan den offentlige funksjonen lagre_artikkel (API-et) orkestrerer en rekke spesialiserte, interne hjelpefunksjoner (merket med _) for å utføre oppgaven.
-
 <html>
 <body>
 <!--StartFragment--><h2 data-pm-slice="1 4 []">Funksjonsoversikt</h2><p>Her er en oversikt over de interne komponentene som gjør jobben.</p>
