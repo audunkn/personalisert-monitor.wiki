@@ -1,8 +1,8 @@
-Atomisk Artikkel-lagring
-
 <html>
 <body>
-<!--StartFragment--><p data-pm-slice="1 3 []">Denne modulen sørger for atomisk lagring av artikler til en Obsidian-vault og en SQLite-database. Formålet er å sikre at dataene er konsistente på tvers av både filsystemet og databasen.</p><h2>Prosessflyt (Atomisk Skrivesekvens)</h2><p>Dette diagrammet viser hvordan en artikkel blir behandlet fra den kommer inn som rådata til den er trygt lagret.</p><pre><code>graph TD
+<!--StartFragment--><p data-pm-slice="1 3 []">Denne modulen sørger for atomisk lagring av artikler til en Obsidian-vault og en SQLite-database. Formålet er å sikre at dataene er konsistente på tvers av både filsystemet og databasen.</p><h2>Prosessflyt (Atomisk Skrivesekvens)</h2><p>Dette diagrammet viser hvordan en artikkel blir behandlet fra den kommer inn som rådata til den er trygt lagret.</p><pre><code>
+```mermaid
+graph TD
     Start([Rådata inn]) --&gt; S1[1. Generer unik ID &amp; Filnavn]
     S1 --&gt; S2
     
@@ -25,7 +25,7 @@ Atomisk Artikkel-lagring
     S4 -- "Suksess" --&gt; Slutt([Fullført vellykket])
     S4 -- "Feil i DB" --&gt; S5[5. Rollback: Slett .md-fil]
     S5 --&gt; SluttFeil([Krasj med feilmelding])
-
+```
     style Start fill:#f9f,stroke:#333,stroke-width:2px
     style Slutt fill:#ccf,stroke:#333,stroke-width:2px
     style SluttFeil fill:#ffcccc,stroke:#f00,stroke-width:2px
