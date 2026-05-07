@@ -1,4 +1,4 @@
-#Atomisk Artikkel-lagring
+Atomisk Artikkel-lagring
 
 Denne modulen er ansvarlig for å ta imot rå artikkel-data fra ulike kilder (RSS, manuell klipping, etc.) og lagre dem konsistent, robust og "atomisk" til både Obsidian-vaulten (som filer) og SQLite-databasen (som metadata).
 
