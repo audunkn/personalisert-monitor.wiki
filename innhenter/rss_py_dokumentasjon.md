@@ -1,6 +1,6 @@
 # rss.py — Teknisk dokumentasjon
 
-![alt](ChatGPT Image 18. mai 2026, 16_07_17.png)
+<img width="1536" height="1024" alt="ChatGPT Image 18  mai 2026, 16_07_17" src="https://github.com/user-attachments/assets/f5eed791-905a-450b-979a-529082432395" />
 
 ## 1. Overordnet beskrivelse
 
