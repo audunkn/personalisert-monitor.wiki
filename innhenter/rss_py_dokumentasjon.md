@@ -1,5 +1,7 @@
 # rss.py — Teknisk dokumentasjon
 
+![alt](ChatGPT Image 18. mai 2026, 16_07_17.png)
+
 ## 1. Overordnet beskrivelse
 
 `rss.py` implementerer RSS/Atom-innhenting med datointervall-filtrering og URL-dedup. Filen henter aktive RSS-kilder fra SQLite, itererer over feed-elementer og lagrer nye artikler i Obsidian-vault og databasen via `vault_skriver`. Feil på én kilde stopper ikke innhenting fra de øvrige.
